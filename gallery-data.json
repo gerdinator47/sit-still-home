@@ -1,4 +1,60 @@
 {
-  "lastUpdated": "2026-10-01T03:11:06.615Z",
-  "images": []
+  "lastUpdated": "2026-11-01T03:21:06.009Z",
+  "images": [
+    {
+      "imageUrl": "?Object.defineProperty:function(a",
+      "title": "b",
+      "description": "==typeof globalThis&&globalThis"
+    },
+    {
+      "imageUrl": "function r(a",
+      "title": ".\");for(var d=0;d<a.length-1;d++){var e=a[d];if(!(e in c))break a;c=c[e]}a=a[a.length-1];d=c[a];b=b(d);b!=d&&b!=null&&n(c,a,{configurable:!0,writable:!0,value:b})}}r(\"Object.is",
+      "description": "function(a){return a?a:function(b"
+    },
+    {
+      "imageUrl": "Array.prototype.includes",
+      "title": "function(a){return a?a:function(b",
+      "description": "c){var d=this;d instanceof String&&(d=String(d));var e=d.length;c=c||0;for(c<0&&(c=Math.max(c+e"
+    },
+    {
+      "imageUrl": "String.prototype.includes",
+      "title": "function(a){return a?a:function(b",
+      "description": "The 'this' value for String.prototype.includes must not be null or undefined\");if(b instanceof RegExp)throw new TypeError(\"First argument to String.prototype.includes must not be a regular expression\");return this.indexOf(b,c||0)!==-1}});function t(a,b,c){a(\"https://csp.withgoogle.com/csp/proto/\"+encodeURIComponent(b),JSON.stringify(c))}function u(){var a;if((a=window.ppConfig)==null?0:a.disableAllReporting)return function(){};var b,c,d,e;return(e=(b=window)==null?void 0:(c=b.navigator)==null?void 0:(d=c.sendBeacon)==null?void 0:d.bind(navigator))!=null?e:v}function v(a,b){var c=new XMLHttpRequest;c.open(\"POST"
+    },
+    {
+      "imageUrl": "__proto__\"),b=y,c=z;return function(){var d=a.call(this),e,f,g,h;t(c,b,{type:\"ACCESS_GET",
+      "title": "unknown",
+      "description": "unknown"
+    },
+    {
+      "imageUrl": "__proto__\"),b=y,c=z;return function(d){d=a.call(this,d);var e,f,g,h;t(c,b,{type:\"ACCESS_SET",
+      "title": "unknown",
+      "description": "unknown"
+    },
+    {
+      "imageUrl": ")",
+      "title": "F=E.concat",
+      "description": "G=navigator.userAgent.match(/Firefox\\/([0-9]+)\\./)"
+    },
+    {
+      "imageUrl": "function D(a",
+      "title": "b){var c=[]",
+      "description": "d=l(Object.getOwnPropertyNames(Object.prototype))"
+    },
+    {
+      "imageUrl": "unknown",
+      "title": "report:{blockers:d}})}};var O=Math.random()",
+      "description": "P=u()"
+    },
+    {
+      "imageUrl": "(function(){var a=u()",
+      "title": "loading\"?C(b,a):document.addEventListener(\"DOMContentLoaded",
+      "description": "function(){C(b"
+    },
+    {
+      "imageUrl": "Web word processing",
+      "title": "width=device-width",
+      "description": "initial-scale=1.0"
+    }
+  ]
 }
